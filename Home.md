@@ -72,3 +72,13 @@ $('#graph').PAcounter({
 	icon: null
 })
 ```
+***
+### Index
+* PAgraph
+ * options
+ * data format
+ * examples
+* PAcounter
+ * options
+ * data format
+ * examples
