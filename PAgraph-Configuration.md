@@ -38,3 +38,12 @@ The element `grid` is made of the two axis object `x` and `y`. Each one has thes
 * `color` color of the grid
 * `label` the color of labels, if *null* labels will not be displayed
 * `openTime` whether to show the indication of opening time in daytime mode (only on x axis)
+
+***
+### `lineInterpolation`
+In history mode this is the method used by D3 to interpolate the line between the points, all possible options are listed [here](https://github.com/mbostock/d3/wiki/SVG-Shapes#line_interpolate). Default value is `cardinal`
+
+***
+### `preFetch`
+Optional function that want as parameter the data that the graph is going to render. It's useful when you receive the data with a structure different from the required one for the graph mode.
+This function must return an array with the data processed.
