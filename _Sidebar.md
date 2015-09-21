@@ -1,5 +1,5 @@
 PAgraph
-* options
+* [options](PAgraph-Options)
 * data
 * examples
 
