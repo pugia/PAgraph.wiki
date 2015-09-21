@@ -1,4 +1,5 @@
-# PAgraph Configuration #
+# PAgraph #
+## Options
 In `PAgraph()` function you can configure various aspect of the graph
 
 ### Params
