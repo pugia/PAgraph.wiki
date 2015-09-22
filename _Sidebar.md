@@ -1,4 +1,4 @@
-PAgraph
+[PAgraph](PAgraph)
 * [options](PAgraph-Options)
 * data
 * examples
