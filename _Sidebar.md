@@ -2,9 +2,9 @@
 	* [PAgraph](PAgraph)
 		* [Options](PAgraph-Options)
 		* [Data models](PAgraph-Data-models)
-		* Examples
+		* [Methods](PAgraph-Methods)
 	* PAcounter
 		* Options
-		* Examples
-* Note
+* Other
 	* [Number format](Number-format)
+	* [Examples](http://c4wi.pugia.com/components/PAgraph/sample/)
