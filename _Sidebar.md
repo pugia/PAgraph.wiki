@@ -6,3 +6,5 @@
 	* PAcounter
 		* Options
 		* Examples
+* Note
+	* [Number format](Number-format)
