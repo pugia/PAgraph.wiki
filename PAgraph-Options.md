@@ -31,13 +31,15 @@ This is where you can configure the appearance of the graph
 The element `graph` is an array of object with two elements:
 * `color` the color of the graph
 * `legend` the label of the graph shown in the legend, it's possible to edit this using the method `setLegendLabel(label, index)`
+* `format` see [Number format](Number-format)
 
 ##### grid
 The element `grid` is made of the two axis object `x` and `y`. Each one has these parameters:
 * `show` whether to show the grid
 * `color` color of the grid
 * `label` the color of labels, if *null* labels will not be displayed
-* `openTime` whether to show the indication of opening time in daytime mode (only on x axis)
+* `openTime` whether to show the indication of opening time in daytime mode (**only on X axis**)
+* `format` see [Number format](Number-format) (**only on Y axis**)
 
 ***
 ### `lineInterpolation`
@@ -46,4 +48,11 @@ In history mode this is the method used by D3 to interpolate the line between th
 ***
 ### `preFetch`
 Optional function that want as parameter the data that the graph is going to render. It's useful when you receive the data with a structure different from the required one for the graph mode.
+
 This function must return an array with the data processed.
+```
+preFetch: function(data) {
+	// do something on data
+	return data;
+}
+```
