@@ -4,7 +4,8 @@ Based on the kind of graph you need to pass data formatted in a different way
 History mode require an array with any lenght of elements with this structure:
 * `label` a string with the label on the X axis
 * `value` the number that will be represented
-#### example
+
+##### example
 ```
 [
 	{ "label": "05 Jun 15", "value": 536 },
@@ -21,7 +22,8 @@ History mode require an array with any lenght of elements with this structure:
 In weekday mode you have to pass an array of 7 elements, with this structure:
 * `label` a string with the day of the week
 * `value` the number that will be represented
-#### example
+
+##### example
 ```
 [
 	{
@@ -59,7 +61,8 @@ In weekday mode you have to pass an array of 7 elements, with this structure:
 History mode require an array made of 24 elements with this structure: 
 * `label` a number with the hour of the day
 * `value` the number that will be represented
-### example
+
+##### example
 ```
 [
 	{ "label": 0, "value": 292 },
