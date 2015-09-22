@@ -10,7 +10,6 @@ The first three need to be used to represent data in a graphic way, while the co
 ### Requirements
 * [jQuery](https://jquery.com/) >= 1.7.2
 * [D3.js](http://d3js.org/) >= 3.5.0
-* [moment.js](http://momentjs.com/) >= 2.10.6
 
 ***
 ### Index
