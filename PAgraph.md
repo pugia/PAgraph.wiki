@@ -9,10 +9,12 @@ $('#graph').PAgraph({
 	config: {
 		graph: [{
 			color: '#88B8C4',
-			legend: 'metric'
+			legend: 'metric',
+			format: null
 		}, {
 			color: '#808E96',
-			legend: 'compare'
+			legend: 'compare',
+			format: null
 		}],
 		grid: {
 			x: {
@@ -24,7 +26,8 @@ $('#graph').PAgraph({
 			y: {
 				show: true,
 				color: '#C6CED3',
-				label: '#C1C1C1'
+				label: '#C1C1C1',
+				format: null
 			}
 		}
 	},
