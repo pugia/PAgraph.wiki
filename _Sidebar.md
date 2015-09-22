@@ -1,9 +1,8 @@
-[PAgraph](PAgraph)
-* [options](PAgraph-Options)
-* data
-* examples
-
-PAcounter
-* options
-* data
-* examples
+* [Home](Home)
+	* [PAgraph](PAgraph)
+		* [Options](PAgraph-Options)
+		* Data models
+		* Examples
+	* PAcounter
+		* Options
+		* Examples
