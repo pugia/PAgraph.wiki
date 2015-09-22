@@ -1,3 +1,4 @@
+# PAgraph
 ## Default configurations
 ```
 $('#graph').PAgraph({	
