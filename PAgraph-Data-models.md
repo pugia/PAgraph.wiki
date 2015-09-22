@@ -1,6 +1,7 @@
-# Data models
+# PAgraph
+## Data models
 Based on the kind of graph you need to pass data formatted in a different way
-## `history`
+### `history`
 History mode require an array with any lenght of elements with this structure:
 * `label` a string with the label on the X axis
 * `value` the number that will be represented
@@ -18,7 +19,7 @@ History mode require an array with any lenght of elements with this structure:
 ]
 ```
 ***
-## `weekday`
+### `weekday`
 In weekday mode you have to pass an array of 7 elements, with this structure:
 * `label` a string with the day of the week
 * `value` the number that will be represented
@@ -57,7 +58,7 @@ In weekday mode you have to pass an array of 7 elements, with this structure:
 ]
 ```
 ***
-## `daytime`
+### `daytime`
 History mode require an array made of 24 elements with this structure: 
 * `label` a number with the hour of the day
 * `value` the number that will be represented
