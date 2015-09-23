@@ -39,4 +39,4 @@ $('#graph').PAgraph({
 ***
 ### • [Options](PAgraph-Options)
 ### • [Data models](PAgraph-Data-models)
-### • [Examples](PAgraph-Examples)
+### • [Methods](PAgraph-Methods)
