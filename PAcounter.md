@@ -1,14 +1,18 @@
 # PAcounter
 ## Default configurations
 ```
-$('#graph').PAcounter({	
+$('#graph').PAcounter({
 	main: {
-		value: 1234,
-		format: null
+		value: 0,
+		format: {
+			decimals: 0
+		}
 	},
 	diff: {
-		value: 12,
-		format: null
+		value: null,
+		format: {
+			decimals: 0
+		}
 	},
 	icon: null
 });
