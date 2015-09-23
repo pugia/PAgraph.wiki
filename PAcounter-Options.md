@@ -19,4 +19,3 @@ This parameter define the secondary number to show in the counter, it is an obje
 #### `icon`
 This is the icon that will be placed above the main number.
 The URL of the image will be placed in an `<img />` tag.
-You can also put directly the HTML code of an SVG file.
