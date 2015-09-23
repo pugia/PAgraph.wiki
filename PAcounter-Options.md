@@ -1,4 +1,4 @@
-# PAgraph
+# PAcounter
 ## Options
 In `PAcounter()` function you set values and format of the number, and define the icon.
 
