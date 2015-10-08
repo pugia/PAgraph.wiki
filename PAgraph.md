@@ -8,15 +8,7 @@ $('#graph').PAgraph({
 		labels: ['daily', 'weekly', 'monthly']
 	},
 	config: {
-		graph: [{
-			color: '#88B8C4',
-			legend: 'metric',
-			format: null
-		}, {
-			color: '#808E96',
-			legend: 'compare',
-			format: null
-		}],
+		graph: [],
 		grid: {
 			x: {
 				show: true,
