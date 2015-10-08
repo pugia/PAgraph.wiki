@@ -19,12 +19,12 @@ History mode require an array with any lenght of elements with this structure:
 ]
 ```
 ***
-### `weekday`
-In weekday mode you have to pass an array of 7 elements, with this structure:
+### `vertical_bar`
+In vertical_bar mode you have to pass an array of X elements, with this structure:
 * `label` a string with the day of the week
 * `value` the number that will be represented
 
-##### example
+##### example #1 - weekday
 ```
 [
 	{
@@ -57,13 +57,8 @@ In weekday mode you have to pass an array of 7 elements, with this structure:
 	}
 ]
 ```
-***
-### `daytime`
-History mode require an array made of 24 elements with this structure: 
-* `label` a number with the hour of the day
-* `value` the number that will be represented
 
-##### example
+##### example #2 - daytime
 ```
 [
 	{ "label": 0, "value": 292 },
