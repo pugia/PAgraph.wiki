@@ -1,25 +1,43 @@
 # PAgraph
 ## Methods
 
-### `mainGraph(data)`
-This is the main method, it takes `data`, apply the `preFetch` function if exist, and render it as the main graph
+### `initGraph(index_wanted, color, legend, format)`
+This method create the graphic elements for the graph to be drawn. `index_wanted` represent the desired index of graph.
+
+This method return the promise of a deferred object. When it is resolved it pass the generated index.
+
 ***
 
-### `comareWith(data)`
-The second method do the same as mainGraph but for the comparison graph.
+### `setData(data, index)`
+This set the data for the graph at the given index
+
+This method return the promise of a deferred object.
+
 ***
 
-### `removeCompare()`
-Remove the comparison graph.
+### `draw()`
+Animate the graph with the given data
+
+***
+
+### `removeGraph(index)`
+Flatten the graph at the given index and then remove the structure from the DOM
+
 ***
 
 ### `setLegendLabel(label, index)`
-Change the legend of the graph with `label`. `index` should be 0 for the main graph and 1 for the comparison one.
+Change the legend of the graph at the given with `label`.
 ***
 
-### `setOpeningTime(open, close)` (only in *daytime* mode)
-Draw the icons to define the opening time. `open` and `close` should be between 0 and 23.
-***
+### Example
+```
+var graph = $('#graph').PAgraph({
+	mode: 'vertical_bar'
+});
 
-### `removeOpeningTime()` (only in *daytime* mode)
-Remove the opening time icons.
+$.when(graph.initGraph(0)).done(function(index) {
+	$.when(graph.setData(result.data, index)).done(function() {
+		graph.draw();
+	});
+});
+```
