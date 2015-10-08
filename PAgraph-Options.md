@@ -10,8 +10,7 @@ This define the type of graph you want to render, there are three kind of graph:
 | mode | description |
 |------|-------------|
 | history | This kind of graph is used to represent data within a specified period, compared with something in the same period |
-| weekday | The weekday graph shows data grouped by the day of the week |
-| daytime | This graph represent the data flow grouped by the time of the day |
+| vertical_bar | Graph with vertical bar, it can represent data grouped by the day of the week, the time of the day, etc... |
 
 ***
 #### `filter` only in *history* mode
@@ -39,7 +38,6 @@ The element `grid` is made of the two axis object `x` and `y`. Each one has thes
 * `show` whether to show the grid
 * `color` color of the grid
 * `label` the color of labels, if *null* labels will not be displayed
-* `openTime` whether to show the indication of opening time in daytime mode (**only on X axis**)
 * `format` see [Number format](Number-format) (**only on Y axis**)
 
 ***
